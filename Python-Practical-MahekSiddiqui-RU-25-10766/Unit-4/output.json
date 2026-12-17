@@ -1,0 +1,44 @@
+[
+    {
+        "ID": 1,
+        "Name": "Aarav",
+        "Category": "AIML",
+        "Score": 85.0
+    },
+    {
+        "ID": 2,
+        "Name": "Priya",
+        "Category": "CSE",
+        "Score": 92.0
+    },
+    {
+        "ID": 3,
+        "Name": "Rahul",
+        "Category": "AIML",
+        "Score": 76.0
+    },
+    {
+        "ID": 4,
+        "Name": "Sneha",
+        "Category": "IT",
+        "Score": 88.0
+    },
+    {
+        "ID": 6,
+        "Name": "Neha",
+        "Category": "IT",
+        "Score": 95.0
+    },
+    {
+        "ID": 7,
+        "Name": "Riya",
+        "Category": "AIML",
+        "Score": 90.0
+    },
+    {
+        "ID": 9,
+        "Name": "Ananya",
+        "Category": "IT",
+        "Score": 81.0
+    }
+]

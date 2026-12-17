@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Students>
+    <Student>
+        <ID>1</ID>
+        <Name>Aarav</Name>
+        <Category>AIML</Category>
+        <Score>85.0</Score>
+    </Student>
+    <Student>
+        <ID>2</ID>
+        <Name>Priya</Name>
+        <Category>CSE</Category>
+        <Score>92.0</Score>
+    </Student>
+    <Student>
+        <ID>3</ID>
+        <Name>Rahul</Name>
+        <Category>AIML</Category>
+        <Score>76.0</Score>
+    </Student>
+    <Student>
+        <ID>4</ID>
+        <Name>Sneha</Name>
+        <Category>IT</Category>
+        <Score>88.0</Score>
+    </Student>
+    <Student>
+        <ID>6</ID>
+        <Name>Neha</Name>
+        <Category>IT</Category>
+        <Score>95.0</Score>
+    </Student>
+    <Student>
+        <ID>7</ID>
+        <Name>Riya</Name>
+        <Category>AIML</Category>
+        <Score>90.0</Score>
+    </Student>
+    <Student>
+        <ID>9</ID>
+        <Name>Ananya</Name>
+        <Category>IT</Category>
+        <Score>81.0</Score>
+    </Student>
+</Students>
